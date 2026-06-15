@@ -1,0 +1,53 @@
+/* верх где текст обложка */
+.plants-hero {
+    background: linear-gradient(135deg, #4F4560 100%);
+    color:#1b1a1a;
+    padding: 60px 0;
+    text-align: center;
+    
+}
+/* шрифт текста с верху */
+.plants-title {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.plants-subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Фильтры каталога пробел*/
+.plants-filters {
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+/* картинки размер  */
+.plants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+   
+}
+/* движение картинок  */
+.plant-card:hover {
+    transform: translateY(-8px);
+}
+
+/* размер ресунков */
+.plant-img {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+
+
+
+
+

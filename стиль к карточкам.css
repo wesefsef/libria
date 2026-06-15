@@ -1,0 +1,48 @@
+
+/* размер картинки*/
+
+.product-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin: 40px 0 60px;
+    padding: 20px 0;
+}
+.main-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* размер цены*/
+.current-price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #4F4560;
+}
+
+/* добавить в карзину форма*/
+.add-to-cart-btn, .buy-now-btn {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+   
+}
+/* цвет*/
+.add-to-cart-btn {
+    background: #4F4560;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
